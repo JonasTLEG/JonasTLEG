@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hey there! 🤗
+
+I'm Jonas, a Biomedical Science student in Singapore.
+
+I'm currently learning Python and R to build innovative and novel solutions to tackle pertinent issues in the healthcare and biotech industry.
 
 <!--
 **JonasTLEG/JonasTLEG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
